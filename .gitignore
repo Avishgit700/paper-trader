@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+local_db.json
+dashboard/.next/
+dashboard/node_modules/
+dashboard/out/
+*.key
+*.pem
